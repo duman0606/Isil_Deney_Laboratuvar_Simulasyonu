@@ -32,7 +32,7 @@ Projenin amacı, farklı malzemelerin fiziksel ve ısıl özelliklerini C progra
 ## Kullanılan Programlama Teknikleri
 
 - Fonksiyonlar
-- Diziler ve struct yapıları
+- Diziler 
 - Pointer aritmetiği
 - Ternary operatör
 - Dinamik bellek yönetimi (malloc ve free)
